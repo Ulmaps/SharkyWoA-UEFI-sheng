@@ -2183,7 +2183,7 @@ SharkyInitMenuSpec (SHARKY_MENU_SPEC *Spec, sharky_u32 LangEn)
   Spec->LangEn = LangEn ? 1u : 0u;
   Spec->KeyboardReady = 0u;
   Spec->ItemCount = 0u;
-  SharkyCopyUtf8 (Spec->BrandName, sizeof (Spec->BrandName), "幻梦OuO");
+  SharkyCopyUtf8 (Spec->BrandName, sizeof (Spec->BrandName), "于然 · DJinn");
   Spec->ClockText[0] = '\0';
   if (Spec->LangEn) {
     SharkyCopyUtf8 (Spec->Title, sizeof (Spec->Title), "Select Operating System");
